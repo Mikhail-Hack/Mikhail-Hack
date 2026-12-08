@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="mikhail-hack-cyber-edo-banner.png" width="100%" alt="Mikhail-Hack Cyber Developer Banner">
+<img src="mikhail-hack-cyber-edo-banner.png" width="100%" alt="Mikhail-Hack Cyberpunk Developer Banner">
 
 # ⚡ MIKHAIL-HACK
 
@@ -11,6 +11,7 @@
 **EN:** Growing in IT by combining programming, artificial intelligence, and professional expertise in Electronic Document Management.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mikhail--Hack-00D9D0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mikhail-Hack)
+[![Profile Views](https://komarev.com/ghpvc/?username=Mikhail-Hack&style=for-the-badge&color=00D9D0&label=PROFILE+VIEWS)](https://github.com/Mikhail-Hack)
 
 </div>
 
@@ -47,31 +48,37 @@ Beginner developer, Electronic Document Management specialist, and technology en
 ### 🌐 Web Development
 
 <p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
 </p>
 
 ### 🔧 Tools & Technologies
 
 <p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
 </p>
 
 ### 🤖 AI & Development
+
+<p>
+<img src="https://img.shields.io/badge/AI_Assisted_Development-00D9D0?style=for-the-badge&logo=openai&logoColor=black" alt="AI Assisted Development">
+<img src="https://img.shields.io/badge/Vibe_Coding-7B2FF7?style=for-the-badge&logo=codeium&logoColor=white" alt="Vibe Coding">
+</p>
 
 - AI-assisted programming
 - Vibe Coding
 - AI-powered prototyping
 - Prompt Engineering (learning)
+- AI-assisted debugging and optimization
 
 ---
 
 ## 📄 Professional Expertise — ЭДО
 
-Моя профессиональная область — электронный документооборот.
+🇷🇺 Моя профессиональная область — электронный документооборот.
 
 **Основные направления:**
 
@@ -81,7 +88,9 @@ Beginner developer, Electronic Document Management specialist, and technology en
 - Автоматизация рабочих процессов.
 - Цифровизация бизнес-процессов.
 
-**Professional focus:**
+🇬🇧 My professional area is Electronic Document Management.
+
+**Key areas:**
 
 - Electronic Document Management (EDM).
 - Digital documents and electronic exchange.
@@ -91,11 +100,11 @@ Beginner developer, Electronic Document Management specialist, and technology en
 
 ---
 
-## ⚡ Vibe Coding & AI
+## ⚡ Vibe Coding & Artificial Intelligence
 
-Я рассматриваю искусственный интеллект как инструмент для ускорения обучения, разработки и реализации идей.
+🇷🇺 Я рассматриваю искусственный интеллект как инструмент для ускорения обучения, разработки и реализации идей.
 
-Мой подход:
+**Мой подход:**
 
 - 💡 Генерировать и развивать идеи.
 - 🤖 Использовать ИИ для помощи в написании кода.
@@ -103,7 +112,21 @@ Beginner developer, Electronic Document Management specialist, and technology en
 - 🔍 Проверять, тестировать и улучшать результат.
 - 📚 Изучать технологии в процессе разработки.
 
-*AI is my assistant, learning is my process, and building is my goal.*
+🇬🇧 I see artificial intelligence as a tool for accelerating learning, development, and turning ideas into real projects.
+
+**My approach:**
+
+- 💡 Generate and develop ideas.
+- 🤖 Use AI to assist with coding.
+- 🧪 Build prototypes and experiment.
+- 🔍 Test, review, and improve results.
+- 📚 Learn new technologies through practice.
+
+<div align="center">
+
+*AI is my assistant. Learning is my process. Building is my goal.*
+
+</div>
 
 ---
 
@@ -115,7 +138,13 @@ Beginner developer, Electronic Document Management specialist, and technology en
 
 Study materials for the 2024 practical demonstration exam in the OIBTS specialty.
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Mikhail-Hack/demoexz24)
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mikhail-Hack/demoexz24)
+
+### 💻 More Projects Coming Soon
+
+Продолжаю создавать собственные проекты, экспериментировать с технологиями и развивать навыки программирования.
+
+More projects are coming as I continue learning, experimenting, and building.
 
 ---
 
@@ -127,23 +156,22 @@ Study materials for the 2024 practical demonstration exam in the OIBTS specialty
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mikhail-Hack&layout=compact&hide_border=true&bg_color=0d1117&title_color=00D9D0&text_color=c9d1d9" alt="Most Used Languages">
 
-</div>
+<br><br>
 
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=Mikhail-Hack&style=for-the-badge&color=00D9D0&label=PROFILE+VIEWS)
+<img src="https://streak-stats.demolab.com?user=Mikhail-Hack&theme=black-ice&hide_border=true&ring=00D9D0&fire=00D9D0&currStreakLabel=00D9D0" width="70%" alt="GitHub Contribution Streak">
 
 </div>
 
 ---
 
-## 🎯 Current Goals
+## 🎯 Current Goals | Мои цели
 
 - 🌱 Improve HTML, CSS and JavaScript skills.
 - 🧠 Learn modern web development.
 - 🤖 Explore AI-assisted development.
 - ⚡ Build useful projects through Vibe Coding.
 - 🔗 Explore automation and integrations with EDO systems.
+- 📚 Improve programming fundamentals.
 - 🚀 Develop my GitHub portfolio.
 
 ---
@@ -152,7 +180,7 @@ Study materials for the 2024 practical demonstration exam in the OIBTS specialty
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mikhail--Hack-181717?style=for-the-badge&logo=github)](https://github.com/Mikhail-Hack)
+[![GitHub](https://img.shields.io/badge/GitHub-Mikhail--Hack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mikhail-Hack)
 
 </div>
 
@@ -165,5 +193,7 @@ Study materials for the 2024 practical demonstration exam in the OIBTS specialty
 **Thanks for visiting my profile!**
 
 *Создаю, экспериментирую, учусь и развиваюсь.*
+
+*Building ideas into reality, one project at a time.*
 
 </div>
